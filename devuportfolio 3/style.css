@@ -1,0 +1,327 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+body{
+    background-color: black;
+    color: #fff;
+}
+header{
+    height: 60px;
+    width: 100%;
+}
+nav{
+    height: 60px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(18, 99, 91, 0.555);
+    position: fixed;
+}
+nav .nav-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    left: 60px;
+    font-size: 1.7rem;
+
+}
+#contents{
+    display: flex;
+    align-items: center;
+    position: relative;
+    right: 100px;
+    gap: 100px;
+    list-style: none;
+}
+#contents a{
+    text-decoration: none;
+    font-size: 1.5rem;
+    transition: 0.8sec all ease;
+}
+#contents a:hover{
+    transform: scale(1.3);
+    color: turquoise;
+}
+.Home-container{
+    height: 100vh;
+    width: 100%;
+    transition: 0.4s all ease;
+    display: flex;
+    justify-content: space-evenly ;
+    align-items: center;
+
+}
+.header-text{
+    font-size: 2.5rem;
+    height: 250px;
+    width: 350px;
+}
+.header-text span{
+    color: turquoise;
+}
+.header-text p{
+    color: rgb(41, 125, 117);
+    font-size: 1.5rem;
+}
+
+.Home-container .portfolio-image {
+    height: 600px;
+    width: 500px;
+    border-radius: 50%;
+    background-image: url("WhatsApp\ Image\ 2025-07-04\ at\ 12.31.50_724e0876.jpg");
+    background-size: cover;
+}
+.About{
+    height: 40vh;
+    width: 100%;
+    background-color: rgb(9, 44, 40);
+    border-bottom: 5px solid rgb(2, 23, 21);
+}
+.About h1{
+    font-size: 3rem;
+    text-align: center;
+    padding: 20px;
+}
+.About p{
+    font-size: 1.2rem;
+    text-align: center;
+    padding: 20px;
+}
+
+.Skills{
+    height: 70vh;
+    width: 100%;
+    background-color: rgb(9, 44, 40);
+}
+
+.Skills h1{
+    font-size: 3.5rem;
+    text-align: center;
+    padding: 20px;
+}
+.skills_container{
+    height: 50vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#Program_Language1{
+    height: 100px;
+    width: 100px;
+    background-image: url("html-5.png");
+    background-size: cover;
+    transition: all 0.5s ease;
+}
+#Program_Language1:hover{
+    transform: scale(1.1);
+}
+#Program_Language2{
+    height: 100px;
+    width: 100px;
+    background-image: url("css-3.png");
+    background-size: cover;
+    transition: all 0.5s ease;
+}
+#Program_Language2:hover{
+    transform: scale(1.1);
+}
+#Program_Language4{
+    height: 100px;
+    width: 100px;
+    background-image: url("icons8-python-480.png");
+    background-size: cover;
+    transition: all 0.5s ease;
+}
+#Program_Language4:hover{
+    transform: scale(1.1);
+}
+
+.Services{
+
+    background-color: black;
+}
+.Services .container{
+    padding: 30px;
+    
+}
+.services-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    grid-gap: 40px;
+    margin-top: 40px;
+}
+.services-list div{
+    background: #262626;
+    padding: 40px;
+    font-size: 13px;
+    font-weight: 300;
+    border-radius: 10px;
+    transition: transform 0.5s;
+}
+.services-list div i{
+    font-size: 50px;
+    margin-bottom: 30px;
+}
+.services-list div h2{
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+.services-list div a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 12px;
+    margin-top: 20px;
+    display: inline-block;
+}
+.services-list div:hover{
+    background: rgb(24, 74, 69);
+    transform: translateY(-10px);
+
+}
+.Services #Services-heading{
+    font-size: 3.7rem;
+    text-align: center;
+    
+}
+
+.portfolio{
+    padding: 50px;
+}
+
+.portfolio .container .portfolio-title{
+    font-size: 3.5rem;
+    text-align: center;
+}
+.portfolio h1{
+    font-size: 2rem;
+}
+.portfolio .work-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    grid-gap: 40px;
+    margin-top: 40px;
+}
+/* .portfolio .work{
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+} */
+.portfolio .work-list p{
+    font-size: 1.4rem;
+    text-align: center;
+}
+.portfolio .work-list img{
+    height: 300px;
+    width: 440px;
+    display: block;
+    border-radius: 10px;
+    transition: transform 0.5s;
+}
+.portfolio .see-more {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 50px;
+}
+.portfolio button{
+    height: 50px;
+    width: 200px;
+    background-color:#307a6471;
+    border:2px solid #1B4D3E;
+    border-radius: 10px;
+    transition: transform 0.5s;
+}
+.portfolio button:hover{
+    background-color: #1B4D3E;
+    transform: scale(1.1);
+    border: 2px solid #1B4D3E;
+}
+ .work:hover img{
+    transform: scale(1.1);
+ }
+ 
+footer{
+    height: 70vh;
+    width: 100%;
+    padding: 50px;
+}
+footer .contact .container .row{
+    height: 90vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+footer .contact .container .row .contact-left h1{
+    font-size: 3rem;
+    position: relative;
+    top: 100px;
+}
+footer .contact .container .row .contact-left a{
+    position: relative;
+    top: 100px;
+    text-decoration: none;
+    padding: 20px;
+}
+footer .contact .container .row .contact-left a i{
+    font-size: 1.3rem;
+    right: 15px;
+    color:#1B4D3E;
+    position: relative;
+}
+footer .contact .container .row .contact-left .social-apps{
+    position: relative;
+    top: 120px;
+    left: 10px;
+}
+footer .contact .container .row .contact-left .social-apps i{
+    font-size: 1.7rem;
+    position: relative;
+    padding: 10px;
+    color: #1B4D3E;
+    transition: transform 0.5s;
+}
+footer .contact .container .row .contact-left .social-apps i:hover{
+    transform: scale(1.4);
+}
+footer .contact .container .row .contact-right form button{
+    display: inline-block;
+    background:#1b4d3e89 ;
+    position: relative;
+    top: 70px;
+    padding: 14px 60px;
+    font-size: 18px;
+    height: 50px;
+    width: 200px;
+    border: none;
+    opacity: 0.7;
+    transition: transform 0.5s;
+    border-radius: 6px;
+    cursor: pointer;
+}
+footer .contact .container .row .contact-right form button:hover{
+    transform: scale(1.1);
+    background: #246854;
+}
+footer .contact .container .row .contact-right form{
+    width: 100%;
+}
+footer .contact .container .row .contact-right form input, form textarea{
+    width: 100%;
+    position: relative;
+    top: 70px;
+    border: 0;
+    outline: none;
+    background: #262626;
+    padding: 15px;
+    margin: 15px 0;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 6px;
+}
